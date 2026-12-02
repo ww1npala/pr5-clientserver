@@ -105,55 +105,64 @@ go run .
 
 Підключення до PostgreSQL, автоматична міграція моделей та успішний запуск Gin.
 
-*[Вставте скриншот запуску сервера]*
+<img width="958" height="360" alt="image" src="https://github.com/user-attachments/assets/a5c3c6f5-464b-40b6-98dc-ba2f17dbf05c" />
+
 
 **2. Реєстрація користувача**
 
 Перевірено створення нового користувача та збереження його даних у базі.
 
-*[Вставте скриншот реєстрації користувача]*
+<img width="681" height="158" alt="image" src="https://github.com/user-attachments/assets/cf1e3515-a5e2-4480-8b2b-e863c1e4319e" />
+
 
 **3. Авторизація та JWT**
 
 Перевірено вхід користувача та отримання JWT-токена.
 
-*[Вставте скриншот авторизації та отримання JWT]*
+<img width="957" height="175" alt="image" src="https://github.com/user-attachments/assets/c9f71aff-4d1c-4b76-b7ed-0d1af95907b5" />
+
 
 **4. Створення інциденту**
 
 Перевірено POST-запит та створення нового інциденту з пріоритетом `critical`.
 
-*[Вставте скриншот створення інциденту]*
+<img width="1179" height="169" alt="image" src="https://github.com/user-attachments/assets/237f8e71-798b-43d8-ab36-53671e50c8d5" />
+
 
 **5. Валідація даних**
 
 Перевірено відхилення некоректного значення пріоритету `urgent` з відповіддю `400 Bad Request`.
 
-*[Вставте скриншот помилки валідації 400 Bad Request]*
+<img width="1177" height="161" alt="image" src="https://github.com/user-attachments/assets/38b2497a-58ac-46e9-8eb0-d28e715edd19" />
+
 
 **6. Отримання інцидентів**
 
 Перевірено отримання списку інцидентів та окремого запису за ID.
 
-*[Вставте скриншот отримання списку та запису за ID]*
+<img width="1178" height="292" alt="image" src="https://github.com/user-attachments/assets/f0c2f9fa-4237-4ef1-81a6-7130658b8341" />
+
 
 **7. Зміна статусу**
 
 Перевірено оновлення статусу інциденту через `PATCH`.
 
-*[Вставте скриншот зміни статусу через PATCH]*
+<img width="1176" height="182" alt="image" src="https://github.com/user-attachments/assets/d9479121-12c2-47d6-8f94-53b115d699c2" />
+
 
 **8. Видалення інциденту**
 
 Перевірено видалення запису з відповіддю `204 No Content` та отримання порожнього списку.
 
-*[Вставте скриншот видалення інциденту]*
+<img width="747" height="173" alt="image" src="https://github.com/user-attachments/assets/e471a8aa-d99e-412c-bd34-dedd64da14a7" />
+
 
 **9. Обробка помилок**
 
 Перевірено відповіді `404 Not Found` для неіснуючого інциденту та `401 Unauthorized` для неправильного пароля.
 
-*[Вставте скриншот відповідей 404 Not Found та 401 Unauthorized]*
+<img width="1181" height="259" alt="image" src="https://github.com/user-attachments/assets/cdf73650-9de3-471f-9959-36f572893b51" />
+
 
 ### 8. Висновок
 
